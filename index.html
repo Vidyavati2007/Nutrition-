@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Diet and Nutrition Awareness Tool for Anganwadi Children: age-group information, nutrition resources, meal awareness and local language support.">
+  <title>NutriCare | Anganwadi Nutrition Awareness</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <a class="logo" href="#home"><span class="logo-icon">🌱</span><span>NutriCare<small>ANGANWADI NUTRITION AWARENESS</small></span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+  <nav id="nav">
+    <a href="#home" data-en="Home" data-kn="ಮುಖಪುಟ">Home</a>
+    <a href="#age" data-en="Age Groups" data-kn="ವಯಸ್ಸಿನ ಗುಂಪುಗಳು">Age Groups</a>
+    <a href="#nutrition" data-en="Nutrition" data-kn="ಪೌಷ್ಟಿಕಾಂಶ">Nutrition</a>
+    <a href="#meals" data-en="Meal Awareness" data-kn="ಊಟದ ಅರಿವು">Meal Awareness</a>
+    <a href="#resources" data-en="Resources" data-kn="ಸಂಪನ್ಮೂಲಗಳು">Resources</a>
+  </nav>
+  <select id="language" aria-label="Select language">
+    <option value="en">English</option><option value="kn">ಕನ್ನಡ</option>
+  </select>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-text">
+    <span class="pill">HEALTHY FOOD • HEALTHY CHILDREN</span>
+    <h1 data-en="Every child deserves a <em>healthy start.</em>" data-kn="ಪ್ರತಿ ಮಗುವಿಗೂ <em>ಆರೋಗ್ಯಕರ ಆರಂಭ</em> ಅಗತ್ಯ.">Every child deserves a <em>healthy start.</em></h1>
+    <p data-en="A simple learning tool for caregivers and Anganwadi communities to understand child nutrition, healthy meals and everyday food habits."
+       data-kn="ಮಕ್ಕಳ ಪೌಷ್ಟಿಕಾಂಶ, ಆರೋಗ್ಯಕರ ಊಟ ಮತ್ತು ದೈನಂದಿನ ಆಹಾರ ಪದ್ಧತಿಗಳನ್ನು ತಿಳಿಯಲು ಆರೈಕೆದಾರರು ಹಾಗೂ ಅಂಗನವಾಡಿ ಸಮುದಾಯಗಳಿಗಾಗಿ ಸರಳ ಕಲಿಕಾ ಸಾಧನ.">A simple learning tool for caregivers and Anganwadi communities to understand child nutrition, healthy meals and everyday food habits.</p>
+    <div class="hero-buttons"><a class="btn primary" href="#age">Explore the modules →</a><a class="btn outline" href="#resources">View resources</a></div>
+    <div class="hero-points"><span>✓ Age-wise information</span><span>✓ Food and meal awareness</span><span>✓ Kannada support</span></div>
+  </div>
+  <div class="hero-visual">
+    <div class="circle circle-one"></div><div class="circle circle-two"></div>
+    <div class="food-art">🥦<span>🍎</span><b>🥕</b><i>🍌</i></div>
+    <div class="hero-note"><strong>🥗</strong><span><b>Eat a variety</b><small>Grow, learn and play!</small></span></div>
+  </div>
+</section>
+
+<section class="quick-stats">
+  <div><b>01</b><span>Age-group information</span></div><div><b>02</b><span>Nutrition resources</span></div><div><b>03</b><span>Meal awareness</span></div><div><b>04</b><span>Local language support</span></div>
+</section>
+
+<section class="section" id="age">
+  <div class="section-title"><span class="overline">MODULE 01</span><h2>Age-group information</h2><p>Nutrition and care needs change as a child grows. Select an age group to read general awareness information.</p></div>
+  <div class="age-grid">
+    <article class="age-card"><div class="age-emoji">👶</div><span class="tag">INFANCY</span><h3>0–6 months</h3><p>Exclusive breastfeeding is recommended for the first six months. Seek support from a qualified health worker for feeding concerns.</p></article>
+    <article class="age-card"><div class="age-emoji">🍼</div><span class="tag">COMPLEMENTARY FEEDING</span><h3>6–8 months</h3><p>At about six months, introduce safe, soft, age-appropriate complementary foods while continuing breastfeeding.</p></article>
+    <article class="age-card"><div class="age-emoji">🧒</div><span class="tag">GROWING TODDLER</span><h3>9–23 months</h3><p>Offer a variety of nutritious foods with suitable texture and frequency. Encourage responsive feeding with patience.</p></article>
+    <article class="age-card"><div class="age-emoji">🎒</div><span class="tag">PRESCHOOL YEARS</span><h3>2–6 years</h3><p>Build regular meal routines, offer different food groups and encourage active play, sleep and handwashing.</p></article>
+  </div>
+  <div class="notice">Note: This website provides general educational information, not an individual feeding plan. For a child's specific needs, consult an Anganwadi worker or qualified health professional.</div>
+</section>
+
+<section class="section soft-bg" id="nutrition">
+  <div class="section-title"><span class="overline">MODULE 02</span><h2>Nutrition resources</h2><p>Learn what different food groups do for the body and discover examples of locally available foods.</p></div>
+  <div class="nutrition-grid">
+    <article class="nutrition-card"><div class="food-icon orange">⚡</div><h3>Energy-giving foods</h3><p>Provide energy for daily activities, play and learning.</p><div class="examples">Rice • Ragi • Jowar • Wheat • Potato</div></article>
+    <article class="nutrition-card"><div class="food-icon pink">💪</div><h3>Body-building foods</h3><p>Protein-rich foods support growth and repair of the body.</p><div class="examples">Dal • Beans • Egg • Milk • Curd</div></article>
+    <article class="nutrition-card"><div class="food-icon green">🛡️</div><h3>Protective foods</h3><p>Fruits and vegetables provide vitamins, minerals and fibre.</p><div class="examples">Spinach • Carrot • Guava • Papaya</div></article>
+    <article class="nutrition-card"><div class="food-icon blue">💧</div><h3>Water and hydration</h3><p>Safe drinking water supports normal body functions.</p><div class="examples">Clean, safe drinking water</div></article>
+    <article class="nutrition-card"><div class="food-icon purple">🥜</div><h3>Fats and oils</h3><p>Suitable fats provide energy and help the body use some vitamins. Use age-safe forms.</p><div class="examples">Vegetable oils • Nut/seed pastes</div></article>
+    <article class="nutrition-card"><div class="food-icon yellow">🌾</div><h3>Local and seasonal foods</h3><p>Use a variety of safe, affordable foods available in the local community.</p><div class="examples">Ragi • Seasonal fruits • Pulses • Greens</div></article>
+  </div>
+</section>
+
+<section class="section" id="meals">
+  <div class="section-title"><span class="overline">MODULE 03</span><h2>Meal-awareness content</h2><p>A varied meal can include foods from different groups. Explore an example below.</p></div>
+  <div class="meal-layout">
+    <div class="plate-panel">
+      <div class="plate-heading">A VARIED MEAL — LEARNING EXAMPLE</div>
+      <div class="plate">
+        <div class="plate-veg"><span>🥬 🥕</span><b>Vegetables</b></div>
+        <div class="plate-grain"><span>🍚</span><b>Grains / millets</b></div>
+        <div class="plate-protein"><span>🫘 🥚</span><b>Protein foods</b></div>
+      </div>
+      <div class="fruit-line">🍌 Seasonal fruit &nbsp; • &nbsp; 💧 Safe drinking water</div>
+    </div>
+    <div class="meal-details">
+      <h3>Build a balanced food routine</h3>
+      <div class="meal-tip"><span>01</span><p><b>Include variety</b><small>Offer different food groups across the day.</small></p></div>
+      <div class="meal-tip"><span>02</span><p><b>Choose local foods</b><small>Use safe, seasonal and locally available ingredients.</small></p></div>
+      <div class="meal-tip"><span>03</span><p><b>Practise food hygiene</b><small>Wash hands, use clean utensils and prepare food safely.</small></p></div>
+      <div class="meal-tip"><span>04</span><p><b>Feed with care</b><small>Encourage children patiently. Never force-feed or shame a child.</small></p></div>
+      <div class="notice">Food texture, serving size and frequency must be appropriate to the child's age and needs. Avoid choking hazards and supervise young children while eating.</div>
+    </div>
+  </div>
+  <div class="meal-builder">
+    <div><span class="overline">INTERACTIVE LEARNING TOOL</span><h3>Create a sample meal</h3><p>Choose one item from each list and view your sample meal.</p></div>
+    <div class="builder-controls">
+      <label>Grain / millet<select id="grain"><option>Rice</option><option>Ragi</option><option>Chapati</option><option>Jowar</option></select></label>
+      <label>Protein food<select id="protein"><option>Dal</option><option>Beans</option><option>Egg</option><option>Curd</option></select></label>
+      <label>Vegetable<select id="vegetable"><option>Carrot</option><option>Spinach</option><option>Pumpkin</option><option>Beans</option></select></label>
+      <label>Fruit<select id="fruit"><option>Banana</option><option>Guava</option><option>Papaya</option><option>Orange</option></select></label>
+      <button class="btn primary" id="makeMeal">Show my meal</button>
+    </div>
+    <p id="mealResult" class="meal-result" aria-live="polite">Your sample meal will appear here.</p>
+  </div>
+</section>
+
+<section class="section soft-bg" id="resources">
+  <div class="section-title"><span class="overline">MODULE 04</span><h2>Healthy habits and trusted resources</h2><p>Simple practices for a safer and healthier food environment.</p></div>
+  <div class="habit-grid">
+    <article><span>🧼</span><h3>Handwashing</h3><p>Wash hands with soap and clean water before preparing or eating food and after using the toilet.</p></article>
+    <article><span>🚰</span><h3>Safe water</h3><p>Use safe drinking water and keep storage containers and cups clean.</p></article>
+    <article><span>🍲</span><h3>Food safety</h3><p>Prepare food hygienically, cook thoroughly and store food safely.</p></article>
+    <article><span>😊</span><h3>Positive mealtimes</h3><p>Create a calm, supportive atmosphere and respond patiently to a child's hunger and fullness cues.</p></article>
+  </div>
+  <div class="source-box"><div><span class="overline">PUBLIC-HEALTH INFORMATION</span><h3>Use approved and updated guidance</h3><p>For programme-specific and child-specific advice, refer to current Government of India and state health guidance and speak with an Anganwadi worker or qualified health professional.</p></div><div class="source-links"><a href="https://www.who.int/health-topics/infant-and-young-child-feeding" target="_blank" rel="noopener">WHO — Infant and young child feeding ↗</a><a href="https://www.mohfw.gov.in/" target="_blank" rel="noopener">Ministry of Health and Family Welfare ↗</a><a href="https://wcd.gov.in/" target="_blank" rel="noopener">Ministry of Women and Child Development ↗</a></div></div>
+</section>
+
+<section class="section quiz-section">
+  <div class="quiz-box"><div><span class="overline">CHECK YOUR LEARNING</span><h2>Quick nutrition quiz</h2><p>Which of these is a protein-rich food?</p><div class="quiz-options"><button data-correct="false">🍭 Candy</button><button data-correct="true">🫘 Dal</button><button data-correct="false">🥤 Soft drink</button></div><p id="quizFeedback" aria-live="polite">Choose an answer to see the result.</p></div><div class="quiz-illustration">🧠<span>✨</span><small>Think • Choose • Learn</small></div></div>
+</section>
+</main>
+<footer><a class="logo footer-logo" href="#home">🌱 NutriCare</a><p>Diet & Nutrition Awareness Tool for Anganwadi Children</p><small>Educational college project • Information is general and should be checked against current official guidance.</small><a href="#home" class="back-top">Back to top ↑</a></footer>
+<script src="script.js"></script>
+</body>
+</html>
